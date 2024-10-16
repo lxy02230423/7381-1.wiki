@@ -1,4 +1,9 @@
 Welcome to the 7381-1 wiki!
+
+
+
+
+
 using UnityEngine;
 using TMPro;
 
